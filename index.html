@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swetha | Digital Marketing Executive Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Personal portfolio of Swetha, an entry-level Digital Marketing Executive specializing in SEO, Paid Marketing (Google & Meta Ads), Social Media Marketing, Analytics, and WordPress. Discover data-driven and hands-on digital marketing projects.">
+  <meta name="keywords" content="Swetha, Digital Marketing, SEO, Google Ads, Meta Ads, Google Analytics 4, WordPress, Tenkasi Event Decoration, Haashtags Technologies Intern, Portfolio">
+  <meta name="author" content="Swetha">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Swetha | Digital Marketing Portfolio">
+  <meta property="og:description" content="Entry-level Digital Marketing Executive applying practical keyword research, SEO, and paid ad strategies to real-world growth.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Custom Cinematic Particle Canvas Background -->
+  <canvas id="ambient-canvas" class="ambient-particles"></canvas>
+  
+  <!-- Premium Custom Cursor Follower -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-glow" id="custom-cursor-glow"></div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="main-header" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand" aria-label="Swetha Home">
+        Swetha<span class="dot-glow">.</span>
+      </a>
+      
+      <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle Navigation Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      
+      <nav class="nav-menu" id="primary-navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#project" class="nav-link">Project</a></li>
+          <li><a href="#seo-process" class="nav-link">SEO Process</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link btn-connect">Let's Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-bar"></div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <!-- Grid Overlay Background -->
+    <div class="grid-overlay"></div>
+    <div class="glow-sphere sphere-1"></div>
+    <div class="glow-sphere sphere-2"></div>
+    
+    <div class="hero-content-container">
+      <div class="hero-text-block">
+        <div class="opportunity-badge reveal-item" data-delay="100">
+          <span class="badge-pulse"></span>
+          OPEN TO ENTRY-LEVEL OPPORTUNITIES
+        </div>
+        
+        <h1 class="hero-title reveal-item" data-delay="300">
+          <span class="hero-first-name">Swetha</span>
+          <span class="hero-role">Digital Marketing Executive</span>
+        </h1>
+        
+        <div class="hero-skill-pills reveal-item" data-delay="500">
+          <span>SEO</span>
+          <span class="pill-divider">•</span>
+          <span>Social Media Marketing</span>
+          <span class="pill-divider">•</span>
+          <span>Google Ads</span>
+          <span class="pill-divider">•</span>
+          <span>Meta Ads</span>
+          <span class="pill-divider">•</span>
+          <span>WordPress</span>
+          <span class="pill-divider">•</span>
+          <span>GA4</span>
+        </div>
+        
+        <blockquote class="hero-positioning reveal-item" data-delay="700">
+          “Turning digital marketing knowledge into practical, real-world implementation.”
+          <cite class="hero-tagline">Learning. Testing. Building. Improving.</cite>
+        </blockquote>
+        
+        <div class="hero-actions reveal-item" data-delay="900">
+          <a href="#project" class="btn btn-primary" id="btn-explore">
+            <span>Explore My Work</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 4V20M12 20L19 13M12 20L5 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="Swetha-Resume.pdf" target="_blank" class="btn btn-secondary" id="btn-resume-hero">
+            <span>View Resume</span>
+          </a>
+        </div>
+
+        <div class="hero-socials reveal-item" data-delay="1100">
+          <a href="https://www.linkedin.com/in/swetha-m-326488292" target="_blank" rel="noopener noreferrer" class="social-icon-link">
+            <span>LinkedIn</span>
+            <svg class="icon-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+          <a href="https://github.com/swetha04-dev" target="_blank" rel="noopener noreferrer" class="social-icon-link">
+            <span>GitHub</span>
+            <svg class="icon-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+          <a href="mailto:mswethatuty@gmail.com" class="social-icon-link">
+            <span>Email</span>
+            <svg class="icon-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Interactive Digital Marketing Floating Visualization Composition -->
+      <div class="hero-visual-block reveal-item" data-delay="600">
+        <!-- Floating Elements inside a 3D Canvas Space -->
+        <div class="floating-space">
+          
+          <!-- Mockup 1: Interactive Search Bar & Query Simulator -->
+          <div class="floating-ui-card search-simulator-card tilt-card" data-speed="2">
+            <div class="card-header">
+              <span class="dot-btn red"></span>
+              <span class="dot-btn yellow"></span>
+              <span class="dot-btn green"></span>
+              <span class="card-title">Google Search Intent</span>
+            </div>
+            <div class="card-body">
+              <div class="sim-search-bar">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <span class="typing-text" id="typing-placeholder"></span>
+                <span class="cursor-pipe">|</span>
+              </div>
+              <div class="sim-results">
+                <div class="sim-result-item">
+                  <div class="sim-url">https://eventdecoration01.netlify.app</div>
+                  <div class="sim-heading">Premium Event Decorators Tenkasi | Floral & Theme Decor</div>
+                  <div class="sim-desc">Looking for best event decoration in Tenkasi? We provide customized balloon styling, floral arrangements, stage setups...</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Mockup 2: Analytics SVG Line Graph and Metrics -->
+          <div class="floating-ui-card analytics-card tilt-card" data-speed="-1">
+            <div class="card-header">
+              <span class="card-title">Keyword Growth (Organic Traffic)</span>
+              <span class="live-indicator">ACTIVE TEST</span>
+            </div>
+            <div class="card-body">
+              <div class="metrics-grid">
+                <div class="metric-item">
+                  <span class="metric-label">CTR</span>
+                  <span class="metric-val text-cyan">4.8%</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-label">Avg. Pos</span>
+                  <span class="metric-val text-orange">12.4</span>
+                </div>
+              </div>
+              <div class="analytics-chart-container">
+                <svg class="analytics-svg" viewBox="0 0 300 120">
+                  <defs>
+                    <linearGradient id="chart-glow" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.4"/>
+                      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- Background Grids -->
+                  <line x1="0" y1="30" x2="300" y2="30" stroke="rgba(255,255,255,0.05)" stroke-dasharray="3,3" />
+                  <line x1="0" y1="60" x2="300" y2="60" stroke="rgba(255,255,255,0.05)" stroke-dasharray="3,3" />
+                  <line x1="0" y1="90" x2="300" y2="90" stroke="rgba(255,255,255,0.05)" stroke-dasharray="3,3" />
+                  <!-- Graph Gradient Area -->
+                  <path d="M 0 110 Q 50 90, 100 80 T 200 40 T 300 15 L 300 120 L 0 120 Z" fill="url(#chart-glow)"/>
+                  <!-- Graph Line -->
+                  <path class="graph-line-draw" d="M 0 110 Q 50 90, 100 80 T 200 40 T 300 15" fill="none" stroke="#00f0ff" stroke-width="3"/>
+                  <!-- Points -->
+                  <circle cx="100" cy="80" r="4" fill="#ff7e29" class="graph-dot" />
+                  <circle cx="200" cy="40" r="4" fill="#00f0ff" class="graph-dot" />
+                  <circle cx="300" cy="15" r="5" fill="#00f0ff" class="graph-dot active" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Mockup 3: Floating Marketing Chips & Keywords -->
+          <div class="keyword-chip-floating chip-1 tilt-card" data-speed="1.5">
+            <span class="chip-dot-cyan"></span> SEO Strategy
+          </div>
+          <div class="keyword-chip-floating chip-2 tilt-card" data-speed="-2">
+            <span class="chip-dot-orange"></span> Google Ads CPC
+          </div>
+          <div class="keyword-chip-floating chip-3 tilt-card" data-speed="2.5">
+            <span class="chip-dot-cyan"></span> Conversion Rate
+          </div>
+          <div class="keyword-chip-floating chip-4 tilt-card" data-speed="-1.2">
+            <span class="chip-dot-orange"></span> Meta Pixel
+          </div>
+          
+        </div>
+      </div>
+    </div>
+    
+    <!-- Animated Scroll Down Indicator -->
+    <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+      <span class="scroll-mouse">
+        <span class="scroll-wheel"></span>
+      </span>
+      <span class="scroll-text">SCROLL TO DISCOVER</span>
+    </a>
+  </section>
+
+  <!-- Section 1: About Me (Alternate Light Background for Readability) -->
+  <section class="about-section light-section" id="about">
+    <div class="section-container">
+      <div class="grid-bg-light"></div>
+      
+      <div class="section-header reveal-on-scroll">
+        <span class="section-eyebrow">01 / ABOUT</span>
+        <h2 class="section-title text-navy">Learning is useful.<br><span class="highlight-text-blue">Applying it is better.</span></h2>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-content reveal-on-scroll">
+          <p class="lead-paragraph">
+            I completed my <strong>B.Sc. Mathematics in 2025</strong> and am currently pursuing <strong>Advanced Digital Marketing training</strong>.
+          </p>
+          <p class="body-paragraph">
+            Instead of keeping my learning limited to theory, I am actively applying digital marketing concepts through practical work. My current hands-on project involves developing the website and SEO foundation for an event decoration business in Tenkasi.
+          </p>
+          <p class="body-paragraph">
+            I have also gained practical industry exposure as a <strong>Digital Marketing Intern at Haashtags Technologies</strong>. I am currently looking for an entry-level opportunity where I can continue building practical expertise across SEO, paid marketing, social media, and analytics.
+          </p>
+        </div>
+        
+        <div class="about-visuals reveal-on-scroll">
+          <!-- Analytical Geometry Dashboard Mockup (Mathematics + Marketing Concept) -->
+          <div class="math-marketing-dashboard">
+            <div class="math-grid-canvas">
+              <div class="grid-axis-x"></div>
+              <div class="grid-axis-y"></div>
+              <!-- Math curves meeting Marketing trends -->
+              <svg class="math-svg" viewBox="0 0 200 200">
+                <path d="M 0,200 Q 80,180 120,80 T 200,20" fill="none" stroke="rgba(15, 23, 42, 0.15)" stroke-width="2" stroke-dasharray="4,4"/>
+                <path d="M 0,160 Q 60,150 100,90 T 200,0" fill="none" stroke="rgba(0, 240, 255, 0.6)" stroke-width="3"/>
+                <circle cx="100" cy="90" r="5" fill="#ff7e29"/>
+                <line x1="100" y1="90" x2="100" y2="200" stroke="#ff7e29" stroke-width="1.5" stroke-dasharray="2,2"/>
+                <line x1="0" y1="90" x2="100" y2="90" stroke="#ff7e29" stroke-width="1.5" stroke-dasharray="2,2"/>
+              </svg>
+              <div class="math-label x-label">Data Inputs</div>
+              <div class="math-label y-label">Growth</div>
+              
+              <!-- Floating stat pill -->
+              <div class="math-stat-pill animate-float">
+                <div class="stat-pill-title">Analytical Logic</div>
+                <div class="stat-pill-desc">B.Sc. Math Background</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Core Skills / Capabilities (Dark Cinematic Background) -->
+  <section class="skills-section dark-section" id="skills">
+    <div class="glow-sphere sphere-3"></div>
+    <div class="section-container">
+      
+      <div class="section-header reveal-on-scroll">
+        <span class="section-eyebrow">02 / CAPABILITIES</span>
+        <h2 class="section-title">What I’m building<br><span class="highlight-text-cyan">practical knowledge in.</span></h2>
+      </div>
+      
+      <div class="skills-grid">
+        
+        <!-- Skill 1: SEO -->
+        <div class="skill-card tilt-card reveal-on-scroll">
+          <div class="skill-icon-box">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </div>
+          <h3 class="skill-title">SEO</h3>
+          <ul class="skill-list">
+            <li>Keyword Research</li>
+            <li>Competitor Analysis</li>
+            <li>Search Intent Analysis</li>
+            <li>On-Page SEO</li>
+            <li>Off-Page SEO</li>
+            <li>Technical SEO Fundamentals</li>
+            <li>Keyword Mapping</li>
+          </ul>
+        </div>
+        
+        <!-- Skill 2: Analytics -->
+        <div class="skill-card tilt-card reveal-on-scroll">
+          <div class="skill-icon-box">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 20V10M12 20V4M6 20v-6"/>
+            </svg>
+          </div>
+          <h3 class="skill-title">Analytics</h3>
+          <ul class="skill-list">
+            <li>Google Analytics 4 (GA4)</li>
+            <li>Google Search Console</li>
+            <li>Performance Analysis Fundamentals</li>
+          </ul>
+        </div>
+        
+        <!-- Skill 3: Paid Marketing -->
+        <div class="skill-card tilt-card reveal-on-scroll">
+          <div class="skill-icon-box">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M15 9a2 2 0 10-4 0v5a2 2 0 01-2 2H6m9-7h3m-3 3h3m-9 4h3"/>
+            </svg>
+          </div>
+          <h3 class="skill-title">Paid Marketing</h3>
+          <ul class="skill-list">
+            <li>Google Ads Fundamentals</li>
+            <li>Meta Ads Fundamentals</li>
+            <li>PPC Concepts
+              <span class="sub-list-chips">
+                <span>CPC</span> <span>CTR</span> <span>CPA</span> <span>CPM</span> <span>ROAS</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Skill 4: Social Media -->
+        <div class="skill-card tilt-card reveal-on-scroll">
+          <div class="skill-icon-box">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M8.684 10.742L19.885 5.142A.5.5 0 0120.6 5.86l-5.6 11.2a.5.5 0 01-.885-.018l-3.32-6.64-6.64-3.32a.5.5 0 01-.018-.885z"/>
+            </svg>
+          </div>
+          <h3 class="skill-title">Social Media</h3>
+          <ul class="skill-list">
+            <li>Meta Business Suite</li>
+            <li>Post & Reel Scheduling</li>
+            <li>Content Planning</li>
+            <li>Caption Writing</li>
+            <li>Reel Script Ideation</li>
+          </ul>
+        </div>
+        
+        <!-- Skill 5: Website Management -->
+        <div class="skill-card tilt-card reveal-on-scroll">
+          <div class="skill-icon-box">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+            </svg>
+          </div>
+          <h3 class="skill-title">Website</h3>
+          <ul class="skill-list">
+            <li>WordPress</li>
+            <li>Website Content Publishing</li>
+            <li>Basic Website Editing</li>
+            <li>Website Structure Planning</li>
+          </ul>
+        </div>
+        
+        <!-- Skill 6: SEO Tools -->
+        <div class="skill-card tilt-card reveal-on-scroll">
+          <div class="skill-icon-box">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+            </svg>
+          </div>
+          <h3 class="skill-title">SEO Tools</h3>
+          <ul class="skill-list">
+            <li>Google Keyword Planner</li>
+            <li>Google Trends</li>
+          </ul>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Featured Project (Alternate Light Background) -->
+  <section class="project-section light-section" id="project">
+    <div class="section-container">
+      <div class="grid-bg-light"></div>
+      
+      <div class="section-header reveal-on-scroll">
+        <span class="section-eyebrow">03 / FEATURED WORK</span>
+        <h2 class="section-title text-navy">Event Decoration<br><span class="highlight-text-blue">Website & SEO Project</span></h2>
+        <div class="project-location-meta">
+          <span class="meta-tag"><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 00-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 00-8-8z"/><circle cx="12" cy="10" r="3"/></svg> Tenkasi, Tamil Nadu</span>
+          <span class="meta-tag tag-progress"><span class="pulse-orange"></span> Work in Progress</span>
+        </div>
+      </div>
+      
+      <div class="project-showcase">
+        <!-- Premium Live Website Frame Mockup -->
+        <div class="project-visual-mockup reveal-on-scroll">
+          <div class="browser-frame">
+            <div class="browser-header">
+              <div class="browser-dots">
+                <span class="dot-btn red"></span>
+                <span class="dot-btn yellow"></span>
+                <span class="dot-btn green"></span>
+              </div>
+              <div class="browser-address-bar">https://eventdecoration01.netlify.app/</div>
+            </div>
+            <div class="browser-screen-content">
+              <!-- Live preview simulation representing event decor services -->
+              <div class="simulation-event-decor-site">
+                <div class="decor-hero">
+                  <div class="decor-logo">Lotus Events</div>
+                  <nav class="decor-nav"><span>Home</span> <span>Services</span> <span>Gallery</span></nav>
+                  <h4 class="decor-heading">Exquisite Event Decoration in Tenkasi</h4>
+                  <p class="decor-tagline">Making your celebrations memorable with professional floral design, stage arrangements & lighting.</p>
+                  <div class="decor-button">Book Decorator</div>
+                </div>
+                <div class="decor-grid-services">
+                  <div class="decor-card">Balloon Styling</div>
+                  <div class="decor-card">Traditional Flowers</div>
+                  <div class="decor-card">Wedding Themes</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project Context Details -->
+        <div class="project-details-card reveal-on-scroll">
+          <h3 class="details-heading">The Hands-on Objective</h3>
+          <p class="body-paragraph">
+            To gain hands-on SEO experience, I started working on a real event decoration business project. 
+          </p>
+          <p class="body-paragraph">
+            I began with business and competitor research to understand services, search behaviour, and website requirements. Based on this research, I planned the website structure, created an initial working version, pushed the project to GitHub, and deployed it through Netlify. 
+          </p>
+          <p class="body-paragraph">
+            I am now working through the SEO process systematically, beginning with structured keyword research.
+          </p>
+          
+          <div class="project-ctas">
+            <a href="https://eventdecoration01.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <span>Launch Live Project</span>
+              <svg class="btn-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="https://github.com/swetha04-dev" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              <span>View Repository</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Interactive Project Journey Workflow -->
+      <div class="project-journey-container reveal-on-scroll">
+        <h3 class="journey-section-title">Project Implementation Journey</h3>
+        
+        <div class="journey-slider-wrapper">
+          <div class="journey-track">
+            
+            <div class="journey-step completed">
+              <div class="step-num">01</div>
+              <div class="step-label">Business Understanding</div>
+              <div class="step-status">Completed</div>
+            </div>
+            
+            <div class="journey-step completed">
+              <div class="step-num">02</div>
+              <div class="step-label">Competitor Analysis</div>
+              <div class="step-status">Completed</div>
+            </div>
+            
+            <div class="journey-step completed">
+              <div class="step-num">03</div>
+              <div class="step-label">Website Structure</div>
+              <div class="step-status">Completed</div>
+            </div>
+            
+            <div class="journey-step completed">
+              <div class="step-num">04</div>
+              <div class="step-label">Initial Website</div>
+              <div class="step-status">Completed</div>
+            </div>
+            
+            <div class="journey-step completed">
+              <div class="step-num">05</div>
+              <div class="step-label">Keyword Research</div>
+              <div class="step-status">Completed</div>
+            </div>
+            
+            <div class="journey-step in-progress">
+              <div class="step-num">06</div>
+              <div class="step-label">Keyword Mapping</div>
+              <div class="step-status">In Progress</div>
+            </div>
+            
+            <div class="journey-step in-progress">
+              <div class="step-num">07</div>
+              <div class="step-label">On-Page SEO</div>
+              <div class="step-status">In Progress</div>
+            </div>
+            
+            <div class="journey-step in-progress">
+              <div class="step-num">08</div>
+              <div class="step-label">Further SEO</div>
+              <div class="step-status">In Progress</div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Section 4: SEO Keyword Research Process (Dark Background) -->
+  <section class="seo-process-section dark-section" id="seo-process">
+    <div class="glow-sphere sphere-4"></div>
+    <div class="section-container">
+      
+      <div class="section-header reveal-on-scroll">
+        <span class="section-eyebrow">04 / SEO PROCESS</span>
+        <h2 class="section-title">Structured research.<br><span class="highlight-text-cyan">Not keyword guesswork.</span></h2>
+        <p class="section-intro">
+          I am currently conducting structured keyword research for the Event Decoration SEO project. Rather than selecting keywords only based on search volume, I am following a process of discovery, expansion, filtering, analysis, and mapping.
+        </p>
+      </div>
+      
+      <!-- Interactive Pipeline UI -->
+      <div class="pipeline-wrapper reveal-on-scroll">
+        <div class="pipeline-line"></div>
+        
+        <div class="pipeline-grid">
+          
+          <!-- Step 1 -->
+          <div class="pipeline-card done">
+            <div class="pipeline-badge">STEP 01</div>
+            <h3 class="pipeline-title">Seed Keyword Research</h3>
+            <p class="pipeline-desc">Identified core business terms, service-based keywords, customer search variations and location-based opportunities related to the event decoration business.</p>
+            <span class="status-marker completed-marker">COMPLETED</span>
+          </div>
+          
+          <!-- Step 2 -->
+          <div class="pipeline-card done">
+            <div class="pipeline-badge">STEP 02</div>
+            <h3 class="pipeline-title">Keyword Expansion</h3>
+            <p class="pipeline-desc">Expanded seed keywords into a larger collection of relevant search terms for deeper analysis.</p>
+            <span class="status-marker completed-marker">COMPLETED</span>
+          </div>
+          
+          <!-- Step 3 -->
+          <div class="pipeline-card done">
+            <div class="pipeline-badge">STEP 03</div>
+            <h3 class="pipeline-title">Filtering & Analysis</h3>
+            <p class="pipeline-desc">
+              Consolidated researched keywords into a master list and evaluated them based on relevance and SEO metrics.
+            </p>
+            <ul class="pipeline-metrics-list">
+              <li>Duplicate Removal</li>
+              <li>Relevance Filtering</li>
+              <li>Search Volume Analysis</li>
+              <li>Keyword Difficulty Analysis</li>
+            </ul>
+            <span class="status-marker completed-marker">COMPLETED</span>
+          </div>
+          
+          <!-- Step 4 -->
+          <div class="pipeline-card current">
+            <div class="pipeline-badge">STEP 04</div>
+            <h3 class="pipeline-title">Keyword Selection</h3>
+            <p class="pipeline-desc">Selecting the most suitable keywords based on intent, relevance, opportunity and business fit.</p>
+            <span class="status-marker progress-marker">IN PROGRESS</span>
+          </div>
+          
+          <!-- Step 5 -->
+          <div class="pipeline-card upcoming">
+            <div class="pipeline-badge">STEP 05</div>
+            <h3 class="pipeline-title">Keyword Mapping</h3>
+            <p class="pipeline-desc">Selected keywords will be assigned to relevant website pages as Primary, Secondary and Supporting keywords.</p>
+            <span class="status-marker upcoming-marker">UPCOMING / IN PROGRESS</span>
+          </div>
+          
+        </div>
+      </div>
+      
+      <!-- Premium Keyword Research CTA Panel -->
+      <div class="keyword-sheets-cta reveal-on-scroll">
+        <div class="sheets-visual-icon">
+          <svg class="sheets-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+            <line x1="3" y1="9" x2="21" y2="9"/>
+            <line x1="3" y1="15" x2="21" y2="15"/>
+            <line x1="9" y1="3" x2="9" y2="21"/>
+            <line x1="15" y1="3" x2="15" y2="21"/>
+          </svg>
+        </div>
+        <div class="sheets-cta-content">
+          <h3 class="sheets-title">Review the Live Search Data</h3>
+          <p class="sheets-text">I document and organize my keyword discovery, metrics analysis, and mapping framework within a master spreadsheet. Real-time search terms, volume estimations, and search intent mappings are logged dynamically.</p>
+          <a href="https://docs.google.com/spreadsheets/d/1S4TRughwTd6H1kSHXal4Rr14ASN8UleSrkP189aabiQ/edit?gid=835009134#gid=835009134" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-glow">
+            <span>Explore My Full Keyword Research</span>
+            <svg class="btn-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Section 5: Experience (Alternate Light Background) -->
+  <section class="experience-section light-section" id="experience">
+    <div class="section-container">
+      <div class="grid-bg-light"></div>
+      
+      <div class="section-header reveal-on-scroll">
+        <span class="section-eyebrow">05 / EXPERIENCE</span>
+        <h2 class="section-title text-navy">Practical industry<br><span class="highlight-text-blue">exposure.</span></h2>
+      </div>
+      
+      <div class="internship-showcase reveal-on-scroll">
+        <div class="internship-header">
+          <div class="role-company-block">
+            <h3 class="internship-role">Digital Marketing Intern</h3>
+            <div class="internship-company">Haashtags Technologies</div>
+          </div>
+          <span class="experience-tag">Internship</span>
+        </div>
+        <div class="internship-body">
+          <div class="internship-desc-col">
+            <p>During my tenure at Haashtags Technologies, I stepped out of theoretical marketing frameworks to handle practical team workflows and coordinate digital assets for active clients.</p>
+          </div>
+          <div class="internship-tasks-col">
+            <h4 class="tasks-heading">Core Responsibilities</h4>
+            <ul class="tasks-list">
+              <li>
+                <div class="task-bullet"></div>
+                <span>Scheduled social media posts and reels using <strong>Meta Business Suite</strong>.</span>
+              </li>
+              <li>
+                <div class="task-bullet"></div>
+                <span>Published and updated website content using <strong>WordPress</strong>.</span>
+              </li>
+              <li>
+                <div class="task-bullet"></div>
+                <span>Contributed script and content ideas for social media reels.</span>
+              </li>
+              <li>
+                <div class="task-bullet"></div>
+                <span>Gained practical exposure to digital marketing team workflows.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Education & Training (Dark Background) -->
+  <section class="learning-section dark-section" id="learning">
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-eyebrow">06 / LEARNING</span>
+        <h2 class="section-title">Education &<br><span class="highlight-text-cyan">Training.</span></h2>
+      </div>
+      
+      <div class="education-timeline reveal-on-scroll">
+        
+        <!-- Timeline Item 1 -->
+        <div class="timeline-card-wrapper">
+          <div class="timeline-dot-active"></div>
+          <div class="timeline-card">
+            <div class="timeline-date">CURRENTLY PURSUING</div>
+            <h3 class="timeline-degree">Advanced Digital Marketing</h3>
+            <div class="timeline-institution">FITA Academy, Chennai</div>
+            <div class="timeline-details">
+              <h4 class="details-label">Practical Focus:</h4>
+              <div class="focus-grid">
+                <span>SEO</span>
+                <span>Google Ads</span>
+                <span>Meta Ads</span>
+                <span>Social Media Marketing</span>
+                <span>Google Analytics 4</span>
+                <span>Google Search Console</span>
+                <span>WordPress</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Timeline Item 2 -->
+        <div class="timeline-card-wrapper">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-date">COMPLETED 2025</div>
+            <h3 class="timeline-degree">B.Sc. Mathematics</h3>
+            <div class="timeline-institution">A.P.C. Mahalakshmi College for Women</div>
+            <div class="timeline-sub-inst">Manonmaniam Sundaranar University</div>
+            <p class="timeline-math-text">Equipped with solid logical foundations, analytical skill sets, quantitative reasoning, and structured data handling competencies.</p>
+          </div>
+        </div>
+        
+      </div>
+      
+      <!-- Previous Professional Experience (Visually smaller, clean presentation) -->
+      <div class="previous-exp-container reveal-on-scroll">
+        <h3 class="previous-exp-title">Previous Professional Experience</h3>
+        
+        <div class="prev-exp-grid">
+          
+          <div class="prev-exp-card">
+            <span class="prev-date">March 2026 – May 2026</span>
+            <h4 class="prev-role">Production Associate</h4>
+            <div class="prev-company">TVS Motor Company, Chennai</div>
+          </div>
+          
+          <div class="prev-exp-card">
+            <span class="prev-date">June 2025 – September 2025</span>
+            <h4 class="prev-role">Production Executive – Apprentice</h4>
+            <div class="prev-company">Tata Electronics, Hosur</div>
+          </div>
+          
+        </div>
+        
+        <!-- Transferable Strengths Badges -->
+        <div class="strengths-wrapper">
+          <h4 class="strengths-title">Transferable Strengths Developed:</h4>
+          <div class="strengths-grid">
+            <span class="strength-badge">Teamwork</span>
+            <span class="strength-badge">Time Management</span>
+            <span class="strength-badge">Process Discipline</span>
+            <span class="strength-badge">Quality Awareness</span>
+            <span class="strength-badge">Basic Data Handling</span>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Section 7: Current Focus (Dark Cinematic Scrolling Section) -->
+  <section class="focus-section dark-section" id="focus">
+    <div class="focus-line-glow"></div>
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-eyebrow">CURRENT DIRECTION</span>
+        <h2 class="section-title">Currently<br><span class="highlight-text-cyan">building.</span></h2>
+      </div>
+      
+      <div class="focus-list-container">
+        
+        <div class="focus-item reveal-on-scroll">
+          <div class="focus-num">01</div>
+          <p class="focus-text">Completing structured Event Decoration keyword research.</p>
+        </div>
+        
+        <div class="focus-item reveal-on-scroll">
+          <div class="focus-num">02</div>
+          <p class="focus-text">Final keyword selection.</p>
+        </div>
+        
+        <div class="focus-item reveal-on-scroll">
+          <div class="focus-num">03</div>
+          <p class="focus-text">Keyword mapping.</p>
+        </div>
+        
+        <div class="focus-item reveal-on-scroll">
+          <div class="focus-num">04</div>
+          <p class="focus-text">Improving the Event Decoration website.</p>
+        </div>
+        
+        <div class="focus-item reveal-on-scroll">
+          <div class="focus-num">05</div>
+          <p class="focus-text">Preparing for further on-page SEO implementation.</p>
+        </div>
+        
+        <div class="focus-item reveal-on-scroll">
+          <div class="focus-num">06</div>
+          <p class="focus-text">Strengthening Google Ads and Meta Ads knowledge.</p>
+        </div>
+        
+        <div class="focus-item reveal-on-scroll">
+          <div class="focus-num">07</div>
+          <p class="focus-text">Developing stronger analytics knowledge.</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Contact (Premium Final Section) -->
+  <section class="contact-section dark-section" id="contact">
+    <div class="glow-sphere sphere-5"></div>
+    <div class="section-container">
+      
+      <div class="contact-layout">
+        <div class="contact-text-col reveal-on-scroll">
+          <span class="section-eyebrow">07 / CONTACT</span>
+          <h2 class="contact-heading">Have an opportunity?<br><span class="highlight-text-cyan">Let’s talk.</span></h2>
+          <p class="contact-intro">I am currently looking for entry-level opportunities in Digital Marketing, SEO and related roles in Chennai.</p>
+          
+          <div class="contact-details-list">
+            <div class="contact-detail-item">
+              <span class="detail-label">Direct Mail</span>
+              <a href="mailto:mswethatuty@gmail.com" class="detail-value hover-glow">mswethatuty@gmail.com</a>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-label">Based in</span>
+              <span class="detail-value">Chennai, Tamil Nadu, India</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-links-col reveal-on-scroll">
+          <!-- Resume CTA Card -->
+          <div class="resume-cta-card" id="resume-section">
+            <h3 class="resume-card-title">Professional Resume</h3>
+            <p class="resume-card-desc">Review my credentials, educational track, and technical training highlights in a clean, printer-friendly layout.</p>
+            <div class="resume-button-container">
+              <a href="Swetha-Resume.pdf" target="_blank" class="btn btn-primary btn-glow" id="resume-download-btn">
+                <span>View Resume</span>
+              </a>
+            </div>
+          </div>
+          
+          <div class="links-grid">
+            <a href="mailto:mswethatuty@gmail.com" class="link-card-interactive">
+              <span class="link-label">Email Me</span>
+              <span class="link-action">mswethatuty@gmail.com <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/swetha-m-326488292" target="_blank" rel="noopener noreferrer" class="link-card-interactive">
+              <span class="link-label">Connect on LinkedIn</span>
+              <span class="link-action">linkedin.com/in/swetha-m-326488292 <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="section-container">
+      <div class="footer-top">
+        <span class="footer-brand">Swetha</span>
+        <div class="footer-social-row">
+          <a href="https://www.linkedin.com/in/swetha-m-326488292" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/swetha04-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:mswethatuty@gmail.com">Email</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-tagline">Digital Marketing Portfolio</p>
+        <p class="copyright">© 2026 Swetha. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
