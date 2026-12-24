@@ -313,116 +313,306 @@
 
   <!-- Section 2: Core Skills / Capabilities (Dark Cinematic Background) -->
   <section class="skills-section dark-section" id="skills">
+    <style>
+      #skills .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+      }
+
+      #skills .skill-card {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(160deg, rgba(22, 27, 46, 0.72) 0%, rgba(13, 16, 28, 0.85) 100%);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 36px 32px;
+        display: flex;
+        flex-direction: column;
+        transition: border-color 0.35s ease, box-shadow 0.35s ease;
+      }
+
+      #skills .skill-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: linear-gradient(90deg, rgba(0, 240, 255, 0.75) 0%, rgba(255, 126, 41, 0.55) 100%);
+        opacity: 0;
+        transition: opacity 0.35s ease;
+      }
+
+      #skills .skill-card:hover {
+        border-color: rgba(0, 240, 255, 0.28);
+        box-shadow: 0 28px 56px -18px rgba(0, 240, 255, 0.14);
+      }
+
+      #skills .skill-card:hover::before {
+        opacity: 1;
+      }
+
+      #skills .skill-card-header {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 24px;
+      }
+
+      #skills .skill-icon-box {
+        margin-bottom: 0;
+        flex-shrink: 0;
+        background: rgba(0, 240, 255, 0.06);
+        border: 1px solid rgba(0, 240, 255, 0.18);
+        transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      #skills .skill-card:hover .skill-icon-box {
+        background: rgba(0, 240, 255, 0.12);
+        border-color: rgba(0, 240, 255, 0.4);
+        box-shadow: 0 0 18px rgba(0, 240, 255, 0.18);
+      }
+
+      #skills .skill-card-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      #skills .skill-index {
+        font-family: var(--font-heading);
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        color: var(--accent-orange);
+      }
+
+      #skills .skill-title {
+        font-size: 1.15rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        margin-bottom: 0;
+      }
+
+      #skills .skill-list {
+        gap: 12px;
+      }
+
+      #skills .skill-list li {
+        flex-direction: row;
+        align-items: center;
+        padding-left: 18px;
+        color: var(--text-dark-primary);
+        transition: color 0.25s ease, padding-left 0.25s ease;
+      }
+
+      #skills .skill-list li::before {
+        top: 50%;
+        transform: translateY(-50%);
+        width: 5px;
+        height: 5px;
+        box-shadow: 0 0 8px rgba(0, 240, 255, 0.45);
+      }
+
+      #skills .skill-list li:hover {
+        color: var(--accent-cyan);
+        padding-left: 22px;
+      }
+
+      #skills .platform-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        list-style: none;
+        margin-top: 4px;
+      }
+
+      #skills .platform-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 999px;
+        background-color: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        font-family: var(--font-heading);
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--text-dark-primary);
+        transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+      }
+
+      #skills .platform-pill svg {
+        width: 16px;
+        height: 16px;
+        color: var(--accent-cyan);
+        flex-shrink: 0;
+      }
+
+      #skills .platform-pill:hover {
+        background-color: rgba(0, 240, 255, 0.08);
+        border-color: rgba(0, 240, 255, 0.4);
+        color: var(--accent-cyan);
+      }
+
+      @media (max-width: 768px) {
+        #skills .skills-grid {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+
+        #skills .skill-card {
+          padding: 28px 22px;
+        }
+
+        #skills .skill-title {
+          font-size: 1.05rem;
+        }
+      }
+    </style>
     <div class="glow-sphere sphere-3"></div>
     <div class="section-container">
 
       <div class="section-header reveal-on-scroll">
-        <span class="section-eyebrow">02 / CAPABILITIES</span>
-        <h2 class="section-title">What I’m building<br><span class="highlight-text-cyan">practical knowledge in.</span>
+        <span class="section-eyebrow">02 / DIGITAL MARKETING SKILLS</span>
+        <h2 class="section-title">Strategy, content &amp;<br><span class="highlight-text-cyan">social execution.</span>
         </h2>
       </div>
 
       <div class="skills-grid">
 
-        <!-- Skill 1: SEO -->
+        <!-- Category 1: Digital Marketing & Strategy -->
         <div class="skill-card tilt-card reveal-on-scroll">
-          <div class="skill-icon-box">
-            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-            </svg>
+          <div class="skill-card-header">
+            <div class="skill-icon-box">
+              <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <div class="skill-card-meta">
+              <span class="skill-index">01</span>
+              <h3 class="skill-title">Digital Marketing &amp; Strategy</h3>
+            </div>
           </div>
-          <h3 class="skill-title">SEO</h3>
+          <ul class="skill-list">
+            <li>Social Media Management</li>
+            <li>LinkedIn Marketing Strategy</li>
+            <li>B2B Content Strategy</li>
+            <li>Competitor Analysis</li>
+            <li>Content Planning</li>
+            <li>Audience Research</li>
+          </ul>
+        </div>
+
+        <!-- Category 2: SEO & Content Marketing -->
+        <div class="skill-card tilt-card reveal-on-scroll">
+          <div class="skill-card-header">
+            <div class="skill-icon-box">
+              <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
+            <div class="skill-card-meta">
+              <span class="skill-index">02</span>
+              <h3 class="skill-title">SEO &amp; Content Marketing</h3>
+            </div>
+          </div>
           <ul class="skill-list">
             <li>Keyword Research</li>
-            <li>Competitor Analysis</li>
             <li>Search Intent Analysis</li>
-            <li>On-Page SEO</li>
-            <li>Off-Page SEO</li>
-            <li>Technical SEO Fundamentals</li>
-            <li>Keyword Mapping</li>
+            <li>SEO-Friendly Blog Writing</li>
+            <li>Blog Topic Research</li>
+            <li>Organic Content Strategy</li>
           </ul>
         </div>
 
-        <!-- Skill 2: Analytics -->
+        <!-- Category 3: Content Creation -->
         <div class="skill-card tilt-card reveal-on-scroll">
-          <div class="skill-icon-box">
-            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 20V10M12 20V4M6 20v-6" />
-            </svg>
+          <div class="skill-card-header">
+            <div class="skill-icon-box">
+              <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+              </svg>
+            </div>
+            <div class="skill-card-meta">
+              <span class="skill-index">03</span>
+              <h3 class="skill-title">Content Creation</h3>
+            </div>
           </div>
-          <h3 class="skill-title">Analytics</h3>
           <ul class="skill-list">
-            <li>Google Analytics 4 (GA4)</li>
-            <li>Google Search Console</li>
-            <li>Performance Analysis Fundamentals</li>
+            <li>Content Ideation</li>
+            <li>Creative Scriptwriting</li>
+            <li>Short-Form Video Content</li>
+            <li>Hook Development</li>
+            <li>Thumbnail Concept Development</li>
+            <li>Social Media Copywriting</li>
           </ul>
         </div>
 
-        <!-- Skill 3: Paid Marketing -->
+        <!-- Category 4: Social Media Platforms -->
         <div class="skill-card tilt-card reveal-on-scroll">
-          <div class="skill-icon-box">
-            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M15 9a2 2 0 10-4 0v5a2 2 0 01-2 2H6m9-7h3m-3 3h3m-9 4h3" />
-            </svg>
+          <div class="skill-card-header">
+            <div class="skill-icon-box">
+              <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+            </div>
+            <div class="skill-card-meta">
+              <span class="skill-index">04</span>
+              <h3 class="skill-title">Social Media Platforms</h3>
+            </div>
           </div>
-          <h3 class="skill-title">Paid Marketing</h3>
-          <ul class="skill-list">
-            <li>Google Ads Fundamentals</li>
-            <li>Meta Ads Fundamentals</li>
-            <li>PPC Concepts
-              <span class="sub-list-chips">
-                <span>CPC</span> <span>CTR</span> <span>CPA</span> <span>CPM</span> <span>ROAS</span>
-              </span>
+          <ul class="platform-pills">
+            <li class="platform-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"></path>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
             </li>
-          </ul>
-        </div>
-
-        <!-- Skill 4: Social Media -->
-        <div class="skill-card tilt-card reveal-on-scroll">
-          <div class="skill-icon-box">
-            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path
-                d="M8.684 10.742L19.885 5.142A.5.5 0 0120.6 5.86l-5.6 11.2a.5.5 0 01-.885-.018l-3.32-6.64-6.64-3.32a.5.5 0 01-.018-.885z" />
-            </svg>
-          </div>
-          <h3 class="skill-title">Social Media</h3>
-          <ul class="skill-list">
-            <li>Meta Business Suite</li>
-            <li>Post & Reel Scheduling</li>
-            <li>Content Planning</li>
-            <li>Caption Writing</li>
-            <li>Reel Script Ideation</li>
-          </ul>
-        </div>
-
-        <!-- Skill 5: Website Management -->
-        <div class="skill-card tilt-card reveal-on-scroll">
-          <div class="skill-icon-box">
-            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-            </svg>
-          </div>
-          <h3 class="skill-title">Website</h3>
-          <ul class="skill-list">
-            <li>WordPress</li>
-            <li>Website Content Publishing</li>
-            <li>Basic Website Editing</li>
-            <li>Website Structure Planning</li>
-          </ul>
-        </div>
-
-        <!-- Skill 6: SEO Tools -->
-        <div class="skill-card tilt-card reveal-on-scroll">
-          <div class="skill-icon-box">
-            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path
-                d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
-            </svg>
-          </div>
-          <h3 class="skill-title">SEO Tools</h3>
-          <ul class="skill-list">
-            <li>Google Keyword Planner</li>
-            <li>Google Trends</li>
+            <li class="platform-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Instagram</span>
+            </li>
+            <li class="platform-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+              <span>Facebook</span>
+            </li>
+            <li class="platform-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+                </path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#0d101c"></polygon>
+              </svg>
+              <span>YouTube</span>
+            </li>
+            <li class="platform-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                </path>
+              </svg>
+              <span>X (Twitter)</span>
+            </li>
           </ul>
         </div>
 
